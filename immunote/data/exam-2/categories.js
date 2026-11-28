@@ -103,14 +103,14 @@ export const CATEGORIES = [
     "name": "두드러기/혈관부종/아나필락시스",
     "group": "면역 질환",
     "order": 63,
-    "professor": "장윤석"
+    "professor": "강성윤"
   },
   {
     "id": "eosinophilic-disorders",
     "name": "호산구성 질환",
     "group": "면역 질환",
     "order": 64,
-    "professor": "박홍우"
+    "professor": "김세훈"
   },
   {
     "id": "drug-allergy",
@@ -124,6 +124,6 @@ export const CATEGORIES = [
     "name": "다양한 알레르기질환",
     "group": "면역 질환",
     "order": 66,
-    "professor": "김세훈"
+    "professor": "양민석"
   }
 ];

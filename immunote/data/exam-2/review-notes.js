@@ -1,4 +1,4 @@
-// AI interpretation is separate from all original grading keys.
+// AI interpretation remains separate from original grading answers.
 export const ASSISTANT_REVIEWS = {
   "past-2-51-2022-30": {
     "status": "ambiguous",
@@ -673,5 +673,111 @@ export const ASSISTANT_REVIEWS = {
     "reviewedAt": "2026-11-25",
     "confidence": "중간",
     "suggestedAnswers": []
+  },
+  "past-2-64-2023-50": {
+    "status": "correction",
+    "originalAnswers": [
+      1
+    ],
+    "suggestedAnswers": [
+      2
+    ],
+    "summary": "원답 ① IL-1과 올해 강의가 지지하는 ② IL-5를 구분합니다.",
+    "rationale": "호산구의 대표 생성·분화·활성·생존 cytokine은 IL-5입니다. 특정 환자의 혈중 농도를 측정하지 않았다는 한계는 있으나 출제 의도와 올해 PDF8·32는 ②를 지지합니다. 원답과 자동 채점은 변경하지 않았습니다.",
+    "references": [
+      {
+        "label": "[261126_05] 호산구성 질환(김세훈)_심현보v1.pdf / 실제 PDF 8, 32, 33쪽"
+      }
+    ],
+    "reviewedAt": "2026-11-28",
+    "confidence": "높음"
+  },
+  "past-2-63-2023-44": {
+    "status": "ambiguous",
+    "originalAnswers": [
+      5
+    ],
+    "suggestedAnswers": [],
+    "summary": "비만세포는 타당하지만 접종 수시간 뒤라는 정보만으로 직접 비면역 기전을 확정하기 어렵습니다.",
+    "rationale": "압박에 의한 두드러기 병력은 유발성 소인을 시사합니다. 그러나 이것과 접종 후 시간 관계만으로 백신의 직접 자극을 입증하거나 IgE 기전을 완전히 배제하지 못합니다. 원답 ⑤를 유지하고 원인성과 기전의 조건 부족을 표시합니다.",
+    "references": [
+      {
+        "label": "[261126_01] 두드러기, 혈관부종, 아나필락시스(강성윤)_배수성.pdf / 실제 PDF 7, 10, 11, 27쪽"
+      }
+    ],
+    "reviewedAt": "2026-11-28",
+    "confidence": "중간"
+  },
+  "past-2-63-2021-28": {
+    "status": "historical",
+    "originalAnswers": [
+      5
+    ],
+    "suggestedAnswers": [],
+    "summary": "원답 ASST는 자가반응성 평가이며 특정 자가항체의 단독 확진검사는 아닙니다.",
+    "rationale": "자가혈청 피부검사 양성은 autoreactivity를 지지합니다. IgG anti-FcεRI 등의 구체적인 자가면역 기전이 확진됐다는 뜻과 구별합니다. 올해 PDF15는 CSU 기전의 출처이고 검사법 자체는 외부 합의문으로 보충합니다.",
+    "references": [
+      {
+        "label": "[261126_01] 두드러기, 혈관부종, 아나필락시스(강성윤)_배수성.pdf / 실제 PDF 15쪽"
+      },
+      {
+        "label": "EAACI/GA2LEN ASST 합의문",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19650847/"
+      }
+    ],
+    "reviewedAt": "2026-11-28",
+    "confidence": "중간"
+  },
+  "past-2-66-2020-44": {
+    "status": "historical",
+    "originalAnswers": [
+      2
+    ],
+    "suggestedAnswers": [],
+    "summary": "우유알레르기 관리와 일반적인 발생 예방, 완전·부분 가수분해를 구분합니다.",
+    "rationale": "이미 우유 섭취 후 증상이 있는 영아의 평가·대체식 선택을 일반 예방 효과로 확대하지 않습니다. 확인된 CMA에서는 적절한 extensively hydrolysed formula 등을 고려하며 중증도별 선택이 필요합니다. 부분가수분해와 같지 않고 일반 영아의 예방 효과를 보장하지 않습니다. 원답 ②는 보존합니다.",
+    "references": [
+      {
+        "label": "[261126_03]다양한 알레르기 질환(양민석)_신서환v1.pdf / 실제 PDF 6, 22쪽"
+      },
+      {
+        "label": "ESPGHAN 2024 CMA 지침",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38374567/"
+      }
+    ],
+    "reviewedAt": "2026-11-28",
+    "confidence": "중간"
+  },
+  "past-2-66-2025-11": {
+    "status": "ambiguous",
+    "originalAnswers": [
+      3
+    ],
+    "suggestedAnswers": [],
+    "summary": "의도된 IgE–비만세포 기전과 실제 땅콩 노출의 원인성 입증은 구분합니다.",
+    "rationale": "보기 중 원답 ③은 음식 IgE 반응의 대표 기전입니다. 다만 옆 승객이 땅콩을 먹었다는 서술만으로 실제 항원 노출 경로·양이나 공기 중 땅콩이 원인이라는 사실을 확정하지 못합니다. 냄새 자체와 단백 항원 노출도 같은 개념이 아닙니다.",
+    "references": [
+      {
+        "label": "[261126_03]다양한 알레르기 질환(양민석)_신서환v1.pdf / 실제 PDF 5, 6, 17, 21쪽"
+      }
+    ],
+    "reviewedAt": "2026-11-28",
+    "confidence": "중간"
+  },
+  "past-2-65-2020-51": {
+    "status": "ambiguous",
+    "originalAnswers": [
+      3
+    ],
+    "suggestedAnswers": [],
+    "summary": "원답 aspirin 유발검사의 맥락을 유지하되 복합약 병력만으로 NSAID 원인성을 확정하지 않습니다.",
+    "rationale": "서로 다른 NSAID에 반복 반응한 상황은 COX-1 교차반응을 생각하게 합니다. 그러나 여러 성분의 동시 투여에서는 정확한 약물명·내약성·반응 양상을 확인해야 합니다. 검사 시행은 전문기관 위험도 평가가 필요하며 원답 ③을 임의 재노출 지시로 읽지 않습니다.",
+    "references": [
+      {
+        "label": "[261126_02] 약물과민반응(김영찬)_백지민v1.pdf / 실제 PDF 19, 23, 25, 26쪽"
+      }
+    ],
+    "reviewedAt": "2026-11-28",
+    "confidence": "중간"
   }
 };

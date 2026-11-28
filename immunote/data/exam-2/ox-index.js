@@ -1,4 +1,4 @@
-// Second-exam concepts in lecture order, including CBL 7.
+// Second-exam concepts in verified lecture order, including CBL 7.
 export const OX_LECTURES = [
   {
     "id": "exam2-immunopharmacology",
@@ -183,6 +183,54 @@ export const OX_LECTURES = [
         "pages": 63
       }
     ]
+  },
+  {
+    "id": "exam2-urticaria-anaphylaxis",
+    "title": "두드러기·혈관부종·아나필락시스",
+    "order": 16,
+    "count": 30,
+    "sources": [
+      {
+        "name": "[261126_01] 두드러기, 혈관부종, 아나필락시스(강성윤)_배수성.pdf",
+        "pages": 47
+      }
+    ]
+  },
+  {
+    "id": "exam2-drug-allergy",
+    "title": "약물과민반응",
+    "order": 17,
+    "count": 30,
+    "sources": [
+      {
+        "name": "[261126_02] 약물과민반응(김영찬)_백지민v1.pdf",
+        "pages": 46
+      }
+    ]
+  },
+  {
+    "id": "exam2-other-allergic-disorders",
+    "title": "다양한 알레르기질환",
+    "order": 18,
+    "count": 30,
+    "sources": [
+      {
+        "name": "[261126_03]다양한 알레르기 질환(양민석)_신서환v1.pdf",
+        "pages": 54
+      }
+    ]
+  },
+  {
+    "id": "exam2-eosinophilic-disorders",
+    "title": "호산구성 질환",
+    "order": 19,
+    "count": 30,
+    "sources": [
+      {
+        "name": "[261126_05] 호산구성 질환(김세훈)_심현보v1.pdf",
+        "pages": 39
+      }
+    ]
   }
 ];
-export const OX_TOTAL = 450;
+export const OX_TOTAL = 570;
