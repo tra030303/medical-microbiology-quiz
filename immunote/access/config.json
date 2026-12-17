@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "kdf": "PBKDF2-SHA256",
+  "iterations": 600000,
+  "salt": "CLQAnLi1oYpYWtyAlVAKBw==",
+  "manifest": "payloads/e7f4dcedfeb20d0556d19bc2129cb4f892de63daa207db2073ad3d0110e9b94a.bin",
+  "build": "e7f4dcedfeb20d0556d19bc2"
+}
