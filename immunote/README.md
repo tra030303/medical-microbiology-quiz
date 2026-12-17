@@ -14,3 +14,5 @@ Node.js와 esbuild@0.25.10을 사용합니다. 비밀번호를 환경 변수 IMM
     node immunote/access/build.mjs pack --source /workspace/immunote-work --out /workspace/immunote-publish
 
 암호화한 배포 폴더 전체로 immunote/를 교체합니다. 원본 문제 모듈·그림·복원한 편집 파일을 함께 공개하지 않습니다. 루트의 기존 미생물학 사이트는 유지합니다. 원래 편집 안내 CHAT_UPDATES.md는 암호화한 원본에 포함됩니다.
+
+GitHub Pages 반영 후에는 해당 커밋 SHA의 build·report-build-status·deploy가 모두 성공했는지 확인합니다. 파일 업로드만으로 게시 완료로 판단하지 않습니다. 자동 배포가 시작되지 않으면 연결된 GitHub 계정의 게시 작업으로 새 배포를 실행하고 동일한 암호화 결과가 배포되었는지 확인합니다.
